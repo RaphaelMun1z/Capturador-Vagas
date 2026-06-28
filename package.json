@@ -1,0 +1,17 @@
+{
+  "name": "capturador-vagas",
+  "version": "1.0.0",
+  "scripts": {
+    "backend": "node server.js",
+    "frontend": "npx serve . -l 5500",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
